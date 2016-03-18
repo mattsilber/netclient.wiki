@@ -26,7 +26,7 @@ Just replace 'bcprov-jdk16-145.jar' with the version you use.
 
 Also make sure to change the password 'ez24get' to whatever yours is.
 
-**Credits for this go to http://stackoverflow.com/a/6378872/1426565 and http://blog.crazybob.org/2010/02/android-trusting-ssl-certificates.html**
+*Credits for this go to http://stackoverflow.com/a/6378872/1426565 and http://blog.crazybob.org/2010/02/android-trusting-ssl-certificates.html*
 
 ### Multi-API Support
 
